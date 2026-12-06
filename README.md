@@ -22,8 +22,6 @@
 
 ![Java](https://img.shields.io/badge/Java-0a0f1f?style=flat-square&logo=openjdk&logoColor=4FC3F7)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-0a0f1f?style=flat-square&logo=springboot&logoColor=4FC3F7)
-![TypeScript](https://img.shields.io/badge/TypeScript-0a0f1f?style=flat-square&logo=typescript&logoColor=4FC3F7)
-![Angular](https://img.shields.io/badge/Angular-0a0f1f?style=flat-square&logo=angular&logoColor=4FC3F7)
 ![Python](https://img.shields.io/badge/Python-0a0f1f?style=flat-square&logo=python&logoColor=4FC3F7)
 ![MySQL](https://img.shields.io/badge/MySQL-0a0f1f?style=flat-square&logo=mysql&logoColor=4FC3F7)
 ![Git](https://img.shields.io/badge/Git-0a0f1f?style=flat-square&logo=git&logoColor=4FC3F7)
@@ -43,8 +41,7 @@
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=vignesh26-09&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vignesh26-09&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+
 
 </div>
 
